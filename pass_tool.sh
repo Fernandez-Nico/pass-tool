@@ -109,7 +109,7 @@ while true; do
         *)
             echo -e "${ROJO}[!] Opción no válida. Inténtalo de nuevo.${FIN}\n"
             ;;
-    end
+    esac
     read -p "Pulsa [Enter] para continuar..."
     clear
 done
