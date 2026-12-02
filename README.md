@@ -16,17 +16,17 @@ Herramienta ligera desarrollada en Bash para sistemas Linux orientada a la segur
 Si quieres clonar este repositorio en tu máquina Linux para probarlo, ejecuta los siguientes comandos:
 
 
-### 1. Descarga el repositorio.
+### 1. Descarga el repositorio y cambia de carpeta.
 ```bash
 git clone https://github.com/Fernandez-Nico/pass-tool.git
+cd pass-tool
 ```
 ### 2. Dale permisos de ejecucion.
 ```bash
 chmod +x pass_tool.sh
 ```
 
-### 3. Cambia de carpeta y ejecuta el script.
+### 3. Ejecuta el script.
 ```bash
-cd pass-tool
 ./pass_tool.sh
 ```
