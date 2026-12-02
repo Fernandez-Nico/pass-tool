@@ -14,7 +14,7 @@ FIN="\e[0m"
 
 mostrar_menu() {
     echo -e "${AZUL}=================================================${FIN}"
-    echo -e "${AZUL}       HERRAMIENTA DE CONTRASEÑAS (ASIR)         ${FIN}"
+    echo -e "${AZUL}       HERRAMIENTA DE CONTRASEÑAS                ${FIN}"
     echo -e "${AZUL}=================================================${FIN}"
     echo -e "1. Generar contraseña segura"
     echo -e "2. Auditar fortaleza de una contraseña"
