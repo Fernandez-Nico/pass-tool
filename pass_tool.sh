@@ -76,7 +76,7 @@ auditar_password() {
     fi
 
     # Comprobar caracteres especiales
-    if [[ "$pass" =~ [\!\@\#\$\%\^\&\*\(\)\_\+\-\=\[\]\{\}\|;:,.<>/?] ]]; then
+    if [[ "$pass" =~ [^a-zA-Z0-9] ]]; then
         ((puntuacion++))
     else
         echo -e "${ROJO}[-] Le faltan caracteres especiales (!@#$, etc.).${FIN}"
